@@ -1,0 +1,499 @@
+@import url('https://fonts.googleapis.com/css2?family=Ultra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Ultra&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Ultra&display=swap');
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+h1,h2, h3, h4, h5, h6{
+    font-family: Ultra;
+}
+
+p,span,input,button,ul,li{
+    font-family: DM sans;
+}
+header{
+    height: 89px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header ul{
+    display: flex;
+    gap: 100px;
+    list-style: 100px;
+
+}
+
+header button{
+    width: 138px;
+    height: 48px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+
+.banner{
+height: 791px;
+display: flex;
+}
+
+.banner img{
+width: 715px;
+height: 791px;
+}
+
+
+.text{
+width: 725px;
+height: 791px;
+background-color: #E7D4BE70;
+}
+
+.fresh{
+margin-top: 150px;
+margin-left: 150px;
+}
+
+#fresh{
+width: 133px;
+height: 276px;
+top: 0;
+left: 0;
+}
+
+
+.fresh h1{
+    font-size: 72px;
+    font-weight: 400;
+}
+
+.pechenye{
+    font-family: Oswald;
+}
+
+.hleb{
+ font-family: Ultra;
+}
+
+.moment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.moment img {
+    width: 532px;
+    height: 559px;
+}
+
+.class{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+
+.hw-4{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+h1,h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+a{
+    text-decoration: none;
+    color :black;
+}
+
+li:hover{
+    color: #c66a0170;
+}
+
+
+
+.image{
+ display: flex;
+ align-items: center;
+ justify-content: space-around;
+}
+
+
+.tung-tung-sahur{
+    display: flex;
+    align-items: flex-end;
+}
+
+
+.title-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.moment1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.images999{
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+
+
+
+.moment3{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.moment3{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    width: 56px;
+    font-weight: 700;
+}
+
+.images998 button{
+    list-style: none;
+    color: black;
+    background-color: white;
+}
+
+
+.menus{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+
+
+/* .footer{
+    border: solid 5px black;
+    background-color: black;
+}
+
+.footer h1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: white;
+}
+
+.social span{
+color: white;
+}
+
+.social a{
+    background-color: orange;
+} */
+
+
+/*------------------------------------*/
+
+footer{
+    height: 500px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer img{
+    background-color: #f5ae5c;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    padding: 10px;
+
+}
+
+
+footer p{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+
+footer h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
